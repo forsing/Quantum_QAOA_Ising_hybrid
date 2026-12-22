@@ -55,9 +55,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_2992.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_plus_1748.csv"),
+    Path("/data/loto7_4740_k101.csv"),
+    Path("/data/loto7_4740_k101_loto_2992.csv"),
+    Path("/data/loto7_4740_k101_loto_plus_1748.csv"),
 )
 
 
@@ -1035,17 +1035,17 @@ Qiskit 3 x 13 Qubits | XY Mixer
 loto7_4740_k101.csv
 VALIDACIJA | NLL 16.69263381
 TEST       | NLL 16.66092139
-NEXT       | 02 04 06 08 10 12 25
+NEXT       | 02 x 06 y 10 z 25
 
 loto7_4740_k101_loto_2992.csv
 VALIDACIJA | NLL 16.71727822
 TEST       | NLL 16.66049519
-NEXT       | 01 03 08 10 12 23 25
+NEXT       | 01 x 08 y 12 z 25
 
 loto7_4740_k101_loto_plus_1748.csv
 VALIDACIJA | NLL 16.79736702
 TEST       | NLL 16.71771443
-NEXT       | 07 09 11 27 34 36 38
+NEXT       | 07 x 11 y 34 z 38
 
 ==================================================================
 """
